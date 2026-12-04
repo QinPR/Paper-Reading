@@ -142,6 +142,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **Blink (ArXiv'2026)**                                       | **2026-11-11** |
 | **CAKE (ArXiv'2026)**                                        | **2026-11-12** |
 | **LYNX (MLSys'2026)**                                        | **2026-11-25** |
+| **MiniMax-M4 (GitHub'2026)**                                 | **2026-12-03** |
 
 
 
