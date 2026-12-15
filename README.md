@@ -144,6 +144,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **LYNX (MLSys'2026)**                                        | **2026-11-25** |
 | **MiniMax-M4 (GitHub'2026)**                                 | **2026-12-03** |
 | **Scaling up Test-Time Compute with Latent Reasoning (NeurIPS'2025)** | **2026-12-15** |
+| **Letting Models Manage Their Own Context (ArXiv'2026)**     | **2026-12-15** |
 
 
 
