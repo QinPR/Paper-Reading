@@ -143,6 +143,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **CAKE (ArXiv'2026)**                                        | **2026-11-12** |
 | **LYNX (MLSys'2026)**                                        | **2026-11-25** |
 | **MiniMax-M4 (GitHub'2026)**                                 | **2026-12-03** |
+| **Scaling up Test-Time Compute with Latent Reasoning  A Recurrent Depth Approach (NeurIPS'2025)** | **2026-12-15** |
 
 
 
