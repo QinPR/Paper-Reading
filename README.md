@@ -149,6 +149,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **MSA2 (ArXiv'2026)**                                        | **2026-12-17** |
 | **Ark (ArXiv'2026)**                                         | **2026-12-18** |
 | **Hawkeye (ArXiv'2026)**                                     | **2026-12-18** |
+| **Together Compiler (ArXiv'2026)**                           | **2026-12-18** |
 
 
 
