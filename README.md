@@ -148,6 +148,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **Mini-Frontier-Lab (ArXiv'2026)**                           | **2026-12-17** |
 | **MSA2 (ArXiv'2026)**                                        | **2026-12-17** |
 | **Ark (ArXiv'2026)**                                         | **2026-12-18** |
+| **Hawkeye (ArXiv'2026)**                                     | **2026-12-18** |
 
 
 
