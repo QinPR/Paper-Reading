@@ -147,6 +147,7 @@ The following table records the paper I read (Hopefully I can update this repo m
 | **Letting Models Manage Their Own Context (ArXiv'2026)**     | **2026-12-15** |
 | **Mini-Frontier-Lab (ArXiv'2026)**                           | **2026-12-17** |
 | **MSA2 (ArXiv'2026)**                                        | **2026-12-17** |
+| **Ark (ArXiv'2026)**                                         | **2026-12-18** |
 
 
 
